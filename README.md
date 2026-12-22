@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 Sobre mim
 - 🎓 Estudo programação por conta própria, em cursos na **Udemy** e na **Alura**
-- 🎯 Foco atual: **HTML5 e JavaScript**
+- 🎯 Foco atual: *Python e JavaScript**
 - 🔧 Trabalho com **manutenção de aparelhos eletrônicos**
 - 💰 Também cuido de **gerenciamento de finanças**
 - 🚀 Objetivo: ser **Analista de Sistemas** ou **Cientista de Dados**
